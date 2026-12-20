@@ -25,6 +25,8 @@ RF.5.4
 RF.5.4.1
 RF.5.4.2
 RF.6
+TS.1
+TS.1.1
 XGA
 XGA.1
 XGA.2

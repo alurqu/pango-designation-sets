@@ -223,6 +223,7 @@ RV.1.2
 RV.1.3
 RV.1.4
 RV.1.5
+RV.1.6
 RV.2
 RV.2.1
 RV.2.1.1
@@ -232,9 +233,13 @@ RW.1.1
 RW.1.1.1
 RW.1.1.2
 RW.1.1.3
+RW.1.1.4
+RW.1.1.5
+RW.1.1.6
 SB.1
 SB.1.1
 SB.1.1.1
+SB.1.1.2
 SC.1
 SD.1
 SD.1.1
@@ -253,6 +258,9 @@ SU.1
 SW.1
 SW.2
 SW.2.1
+SW.2.1.1
+SW.2.1.2
+SW.2.1.3
 SW.3
 TA.1
 TB.1
@@ -264,6 +272,9 @@ TJ.1
 TJ.1.1
 TK.1
 TL.1
+TR.1
+TS.1
+TS.1.1
 XER
 XFC
 XFC.1
@@ -673,3 +684,7 @@ XHA
 XHB
 XHC
 XHD
+XHF
+XHG
+XHH
+XHK
